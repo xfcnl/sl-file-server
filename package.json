@@ -1,17 +1,28 @@
 {
   "name": "sl-file-server",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Generate a static HTML file browser for any directory with a preview server",
   "bin": {
     "sl-file-server": "./bin/cli.js"
   },
   "main": "lib/scanner.js",
-  "files": ["bin", "lib", "package.json", "README.md", "LICENSE"],
+  "files": [
+    "bin",
+    "lib",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "node bin/cli.js",
     "prepublishOnly": "npm install"
   },
-  "keywords": ["file-explorer", "directory-browser", "static-html", "file-server"],
+  "keywords": [
+    "file-explorer",
+    "directory-browser",
+    "static-html",
+    "file-server"
+  ],
   "license": "Apache-2.0",
   "dependencies": {
     "commander": "^11.1.0",
