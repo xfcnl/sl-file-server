@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Generate a static HTML file browser for any directory with a preview server",
   "bin": {
-    "sl-file-server": "./bin/cli.js"
+    "sl-file-server": "bin/cli.js"
   },
   "main": "lib/scanner.js",
   "files": [
@@ -11,11 +11,11 @@
     "lib",
     "package.json",
     "README.md",
+    "README-zh-CN.md",
     "LICENSE"
   ],
   "scripts": {
-    "start": "node bin/cli.js",
-    "prepublishOnly": "npm install"
+    "start": "node bin/cli.js"
   },
   "keywords": [
     "file-explorer",
