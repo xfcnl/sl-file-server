@@ -1,6 +1,6 @@
 {
   "name": "sl-file-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate a static HTML file browser for any directory with a preview server",
   "bin": {
     "sl-file-server": "bin/cli.js"
@@ -15,7 +15,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "start": "node bin/cli.js"
+    "start": "node bin/cli.js",
+    "build": "node bin/cli.js --sl"
   },
   "keywords": [
     "file-explorer",
